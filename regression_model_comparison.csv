@@ -1,0 +1,11 @@
+Stage,Model,MAE,MSE,RMSE,R2
+Baseline,Mean baseline (Dummy),12.6152,207.5448,14.4064,-0.0001
+Default (selected features),Ridge Regression,12.8807,215.4155,14.677,-0.038
+Default (selected features),Random Forest,12.8536,214.8079,14.6563,-0.0351
+Default (selected features),Gradient Boosting,12.869,214.993,14.6626,-0.036
+Tuned,Ridge Regression,12.9048,216.3365,14.7084,-0.0425
+Tuned,Random Forest,12.8536,214.8079,14.6563,-0.0351
+Tuned,Gradient Boosting,12.8297,213.949,14.627,-0.0309
+Tuned + TF-IDF/SVD,Ridge Regression,12.9511,219.1095,14.8023,-0.0558
+Tuned + TF-IDF/SVD,Random Forest,12.8217,219.8755,14.8282,-0.0595
+Tuned + TF-IDF/SVD,Gradient Boosting,12.9987,224.2478,14.9749,-0.0806
