@@ -1,0 +1,4 @@
+Model,CV RMSE without text,CV RMSE with text,Test RMSE without text,Test RMSE with text,Test R2 without text,Test R2 with text
+Ridge Regression,14.3642,14.4404,14.7084,14.8023,-0.0425,-0.0558
+Random Forest,14.3704,14.8548,14.6563,14.8282,-0.0351,-0.0595
+Gradient Boosting,14.3633,14.5404,14.627,14.9749,-0.0309,-0.0806

@@ -1,0 +1,5 @@
+Model,CV MAE,CV RMSE (mean),CV RMSE (std),CV R2 (mean),CV R2 (std),Train R2 (mean)
+Mean baseline (Dummy),12.5214,14.4634,0.1109,-0.0062,0.0042,0.0
+Ridge Regression,12.4198,14.3737,0.0931,0.0062,0.0106,0.028
+Random Forest,12.4111,14.3704,0.1022,0.0066,0.0116,0.029
+Gradient Boosting,12.3979,14.3633,0.105,0.0076,0.0125,0.0302

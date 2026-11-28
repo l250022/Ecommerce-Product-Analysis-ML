@@ -1,0 +1,4 @@
+Model,Best parameters,CV RMSE before,CV RMSE after,Test RMSE before,Test RMSE after,Test R2 before,Test R2 after
+Ridge Regression,{'model__alpha': 0.1},14.3737,14.364175487644328,14.677,14.70838160032224,-0.038,-0.04245171395792835
+Random Forest,"{'model__max_depth': 10, 'model__min_samples_leaf': 1, 'model__n_estimators': 100}",14.3704,14.370400429720096,14.6563,14.656326536106777,-0.0351,-0.035086000070154943
+Gradient Boosting,"{'model__learning_rate': 0.05, 'model__max_depth': 2, 'model__n_estimators': 200}",14.3633,14.363267974349105,14.6626,14.626997153540165,-0.036,-0.03094743813909373
